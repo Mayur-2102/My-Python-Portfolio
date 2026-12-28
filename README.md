@@ -42,11 +42,11 @@ Hi! I'm Mayur Salunke, an aspiring AI & Data Science Engineer.
 
 ## 🟢 Python Beginner Projects
 
-No.| Project Description |
-01| Number Guessing Game| A Python game where users guess a randomly generated number.
-02| Leap Year Checker| Checks whether a given year is a leap year.
-03| Simple Calculator| Performs basic mathematical operations.
-04| Rock Paper Scissors| A simple interactive game using Python.
+#### No.| Project Description |
+#### 01| Number Guessing Game| A Python game where users guess a randomly generated number.
+#### 02| Leap Year Checker| Checks whether a given year is a leap year.
+#### 03| Simple Calculator| Performs basic mathematical operations.
+#### 04| Rock Paper Scissors| A simple interactive game using Python.
 
 ## 🟡 Python Intermediate Projects
 
